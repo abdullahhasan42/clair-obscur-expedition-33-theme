@@ -1,7 +1,7 @@
 <h1 align="center">Clair Obscur Expedition 33</h1>
 
 <p align="center">
-<a href="https://github.com/abdullahhasan42/clair-obscur-expedition-33-plugin"><img src="https://img.shields.io/badge/Get_the-companion_plugin-c8963c" alt="Get the companion plugin"></a>
+<a href="https://community.obsidian.md/plugins/clair-obscur-expedition-companion"><img src="https://img.shields.io/badge/Get_the-companion_plugin-c8963c" alt="Get the companion plugin"></a>
 <img src="https://img.shields.io/badge/version-1.0.0-d6283a" alt="Version 1.0.0">
 <img src="https://img.shields.io/badge/Obsidian-1.5.8%2B-7c3aed" alt="Obsidian 1.5.8+">
 <img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="MIT license">
@@ -75,7 +75,7 @@ Also frames, bullets, rules, glow, text scale, and a switch for every effect.
 
 1. Settings → Appearance → Themes → Manage: search **Clair Obscur Expedition 33**, install and use it.
 2. Optional: install **Style Settings** for the options above.
-3. Optional: the [companion plugin](https://github.com/abdullahhasan42/clair-obscur-expedition-33-plugin) for the diamond menus, saves and screens.
+3. Optional: the [companion plugin](https://community.obsidian.md/plugins/clair-obscur-expedition-companion) for the diamond menus, saves and screens.
 
 Manual install: copy `theme.css` and `manifest.json` into `<vault>/.obsidian/themes/Clair Obscur Expedition 33/`.
 
