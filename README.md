@@ -97,3 +97,5 @@ Static art, no parallax and no pointer tracking. The title screens idle at about
 Cormorant SC and Cormorant Garamond, subset and embedded, under the SIL Open Font License (`fonts/OFL-Cormorant.txt`). Code and original art under the MIT license (`LICENSE`).
 
 > Unofficial fan project, made out of love for Clair Obscur: Expedition 33. Not affiliated with or endorsed by Sandfall Interactive or Kepler Interactive. No game art, logos or fonts are included; every image is an original render or drawing. Quoted lines are short excerpts used for commentary.
+
+<img src="https://hits.sh/github.com/abdullahhasan42/clair-obscur-expedition-33-theme.svg" width="1" height="1" alt="" />
